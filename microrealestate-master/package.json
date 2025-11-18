@@ -36,7 +36,7 @@
     "lint": "yarn workspaces foreach -pv run lint",
     "dev": "cross-env MRE_VERSION=dev node cli/src/index.js dev",
     "mre": "cross-env MRE_VERSION=local node cli/src/index.js",
-    "build": "yarn run mre build",y
+    "build": "yarn run mre build",
     "start": "yarn run mre start",
     "stop": "yarn run mre stop",
     "ci": "yarn run mre ci",
