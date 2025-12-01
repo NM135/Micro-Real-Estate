@@ -3,5 +3,18 @@
   "version": "1.0.0",
   "main": "index.js",
   "author": "NM135 <Developer@econo-lodge-nm.com>",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NM135/Micro-Real-Estate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NM135/Micro-Real-Estate/issues"
+  },
+  "homepage": "https://github.com/NM135/Micro-Real-Estate#readme",
+  "description": ""
 }
